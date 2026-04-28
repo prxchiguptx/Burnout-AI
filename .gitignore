@@ -1,0 +1,21 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Secrets
+.env
+.env.*
+
+# Python backend
+__pycache__/
+*.pyc
+venv/
+
+# Node frontend
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# OS / IDE
+.vscode/
+.idea/
